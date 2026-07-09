@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OVG CIVILS (Pty) Ltd | Construction Contractor Bethlehem</title>
+  <meta name="description" content="OVG CIVILS (Pty) Ltd - Professional construction contractor in Bethlehem. 4.4 star rated. Specializing in civil construction, building excellence since inception. Get a quote today.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0a1a2f;
+      --navy-light: #12294a;
+      --navy-dark: #061222;
+      --gold: #d4af37;
+      --gold-light: #e8c766;
+      --gold-dark: #b8941f;
+    }
+    
+    body {
+      font-family: 'Inter', sans-serif;
+      scroll-behavior: smooth;
+    }
+    
+    h1, h2, h3, h4, h5 {
+      font-family: 'Manrope', sans-serif;
+    }
+    
+    .hero-gradient {
+      background: linear-gradient(135deg, rgba(10, 26, 47, 0.95) 0%, rgba(18, 41, 74, 0.92) 50%, rgba(6, 18, 34, 0.95) 100%),
+        url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=2070&auto=format&fit=crop') center/cover no-repeat;
+    }
+    
+    .gold-gradient {
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+    }
+    
+    .text-gradient {
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    
+    .nav-blur {
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    
+    .card-hover {
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+    
+    .card-hover:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(10, 26, 47, 0.15);
+    }
+    
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+      transition: all 0.3s ease;
+    }
+    
+    .btn-gold:hover {
+      background: linear-gradient(135deg, var(--gold-dark) 0%, var(--gold) 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(212, 175, 55, 0.3);
+    }
+    
+    .service-icon {
+      background: linear-gradient(135deg, var(--navy-light) 0%, var(--navy) 100%);
+    }
+    
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    .animate-fade-up {
+      animation: fadeInUp 0.8s ease-out forwards;
+    }
+    
+    .gallery-img {
+      transition: transform 0.6s ease, filter 0.6s ease;
+    }
+    
+    .gallery-item:hover .gallery-img {
+      transform: scale(1.1);
+      filter: brightness(0.8);
+    }
+    
+    .star-rating {
+      color: #fbbf24;
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+  <!-- Navigation -->
+  <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <div class="flex items-center gap-3">
+          <div class="w-11 h-11 gold-gradient rounded-lg flex items-center justify-center">
+            <i class="fa-solid fa-helmet-safety text-white text-xl"></i>
+          </div>
+          <div>
+            <div class="text-white font-bold text-xl tracking-tight" style="font-family: 'Manrope', sans-serif;">OVG CIVILS</div>
+            <div class="text-gray-300 text-xs tracking-wider">(Pty) Ltd</div>
+          </div>
+        </div>
+        
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#home" class="text-gray-200 hover:text-white font-medium transition">Home</a>
+          <a href="#services" class="text-gray-200 hover:text-white font-medium transition">Services</a>
+          <a href="#projects" class="text-gray-200 hover:text-white font-medium transition">Projects</a>
+          <a href="#about" class="text-gray-200 hover:text-white font-medium transition">About</a>
+          <a href="#contact" class="text-gray-200 hover:text-white font-medium transition">Contact</a>
+          <a href="tel:0729547470" class="btn-gold text-white px-6 py-2.5 rounded-lg font-semibold shadow-lg">
+            <i class="fa-solid fa-phone mr-2"></i>Call Now
+          </a>
+        </div>
+        
+        <button id="mobile-menu-btn" class="md:hidden text-white text-2xl">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+    
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-[var(--navy)] border-t border-gray-700">
+      <div class="px-4 py-6 space-y-4">
+        <a href="#home" class="block text-gray-200 hover:text-white font-medium py-2">Home</a>
+        <a href="#services" class="block text-gray-200 hover:text-white font-medium py-2">Services</a>
+        <a href="#projects" class="block text-gray-200 hover:text-white font-medium py-2">Projects</a>
+        <a href="#about" class="block text-gray-200 hover:text-white font-medium py-2">About</a>
+        <a href="#contact" class="block text-gray-200 hover:text-white font-medium py-2">Contact</a>
+        <a href="tel:0729547470" class="block btn-gold text-white px-6 py-3 rounded-lg font-semibold text-center">
+          <i class="fa-solid fa-phone mr-2"></i>072 954 7470
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-gradient min-h-screen flex items-center pt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div class="text-white animate-fade-up">
+          <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full mb-6 border border-white/20">
+            <div class="flex star-rating text-sm">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+            </div>
+            <span class="text-sm font-semibold">4.4 Stars • 7 Google Reviews</span>
+          </div>
+          
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-6" style="font-family: 'Manrope', sans-serif;">
+            Building Your Vision with <span class="text-gradient">Excellence</span>
+          </h1>
+          
+          <p class="text-lg sm:text-xl text-gray-300 mb-8 leading-relaxed max-w-xl">
+            OVG CIVILS (Pty) Ltd delivers premium construction solutions in Bethlehem and surrounding areas. From concept to completion, we build with precision, integrity, and unmatched craftsmanship.
+          </p>
+          
+          <div class="flex flex-col sm:flex-row gap-4 mb-12">
+            <a href="#contact" class="btn-gold text-white px-8 py-4 rounded-lg font-bold text-center shadow-xl">
+              <i class="fa-solid fa-clipboard-list mr-2"></i>Get Free Quote
+            </a>
+            <a href="#projects" class="bg-white/10 backdrop-blur-sm border-2 border-white/30 text-white px-8 py-4 rounded-lg font-bold text-center hover:bg-white/20 transition">
+              <i class="fa-solid fa-images mr-2"></i>View Projects
+            </a>
+          </div>
+          
+          <div class="grid grid-cols-3 gap-6 pt-8 border-t border-white/20">
+            <div>
+              <div class="text-3xl font-bold text-gradient mb-1">10+</div>
+              <div class="text-sm text-gray-400">Years Experience</div>
+            </div>
+            <div>
+              <div class="text-3xl font-bold text-gradient mb-1">50+</div>
+              <div class="text-sm text-gray-400">Projects Done</div>
+            </div>
+            <div>
+              <div class="text-3xl font-bold text-gradient mb-1">100%</div>
+              <div class="text-sm text-gray-400">Client Satisfaction</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="hidden lg:block">
+          <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/20">
+            <h3 class="text-white text-2xl font-bold mb-6">Request a Free Consultation</h3>
+            <form id="hero-form" class="space-y-4">
+              <input type="text" placeholder="Full Name" class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-[var(--gold)]" required>
+              <input type="tel" placeholder="Phone Number" class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-[var(--gold)]" required>
+              <select class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 text-white focus:outline-none focus:ring-2 focus:ring-[var(--gold)]" required>
+                <option value="" class="text-gray-800">Select Service</option>
+                <option value="residential" class="text-gray-800">Residential Construction</option>
+                <option value="commercial" class="text-gray-800">Commercial Construction</option>
+                <option value="civil" class="text-gray-800">Civil Engineering</option>
+                <option value="renovation" class="text-gray-800">Renovations</option>
+              </select>
+              <button type="submit" class="w-full btn-gold text-white py-4 rounded-lg font-bold text-lg">
+                Get Started Today
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Badges -->
+  <section class="bg-[var(--navy)] py-8 border-y border-gray-700">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <div class="text-white">
+          <i class="fa-solid fa-shield-halved text-3xl text-[var(--gold)] mb-2"></i>
+          <div class="font-semibold">Licensed & Insured</div>
+        </div>
+        <div class="text-white">
+          <i class="fa-solid fa-award text-3xl text-[var(--gold)] mb-2"></i>
+          <div class="font-semibold">Quality Guaranteed</div>
+        </div>
+        <div class="text-white">
+          <i class="fa-solid fa-clock text-3xl text-[var(--gold)] mb-2"></i>
+          <div class="font-semibold">On-Time Delivery</div>
+        </div>
+        <div class="text-white">
+          <i class="fa-solid fa-handshake text-3xl text-[var(--gold)] mb-2"></i>
+          <div class="font-semibold">Trusted Partner</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-20 lg:py-28 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <div class="inline-block text-[var(--gold)] font-semibold mb-3">OUR EXPERTISE</div>
+        <h2 class="text-4xl lg:text-5xl font-extrabold text-[var(--navy)] mb-4" style="font-family: 'Manrope', sans-serif;">
+          Construction Services Built to Last
+        </h2>
+        <p class="text-gray-600 text-lg">
+          From civil works to commercial builds, we deliver comprehensive construction solutions tailored to your vision and budget.
+        </p>
+      </div>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="bg-white p-8 rounded-2xl shadow-lg card-hover border border-gray-100">
+          <div class="service-icon w-16 h-16 rounded-xl flex items-center justify-center mb-6">
+            <i class="fa-solid fa-building text-white text-2xl"></i>
+          </div>
+          <h3 class="text-2xl font-bold text-[var(--navy)] mb-3">Commercial Construction</h3>
+          <p class="text-gray-600 mb-4">
+            Office buildings, retail spaces, and industrial facilities built to commercial standards with premium finishes.
+          </p>
+          <ul class="space-y-2 text-gray-600">
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[var(--gold)]"></i> Office Complexes</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[var(--gold)]"></i> Retail Developments</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[var(--gold)]"></i> Warehouses</li>
+          </ul>
+        </div>
+        
+        <div class="bg-white p-8 rounded-2xl shadow-lg card-hover border border-gray-100">
+          <div class="service-icon w-16 h-16 rounded-xl flex items-center justify-center mb-6">
+            <i class="fa-solid fa-house-chimney text-white text-2xl"></i>
+          </div>
+          <h3 class="text-2xl font-bold text-[var(--navy)] mb-3">Residential Projects</h3>
+          <p class="text-gray-600 mb-4">
+            Custom homes and housing developments crafted with attention to detail and lasting quality.
+          </p>
+          <ul class="space-y-2 text-gray-600">
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[var(--gold)]"></i> Custom Homes</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[var(--gold)]"></i> Housing Estates</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[var(--gold)]"></i> Renovations</li>
+          </ul>
+        </div>
+        
+        <div class="bg-white p-8 rounded-2xl shadow-lg card-hover border border-gray-100">
+          <div class="service-icon w-16 h-16 rounded-xl flex items-center justify-center mb-6">
+            <i class="fa-solid fa-road text-white text-2xl"></i>
+          </div>
+          <h3 class="text-2xl font-bold text-[var(--navy)] mb-3">Civil Engineering</h3>
+          <p class="text-gray-600 mb-4">
+            Infrastructure development including roads, bridges, and site preparation with engineering precision.
+          </p>
+          <ul class="space-y-2 text-gray-600">
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[var(--gold)]"></i> Road Construction</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[var(--gold)]"></i> Earthworks</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[var(--gold)]"></i> Drainage Systems</li>
+          </ul>
+        </div>
+        
+        <div class="bg-white p-8 rounded-2xl shadow-lg card-hover border border-gray-100">
+          <div class="service-icon w-16 h-16 rounded-xl flex items-center justify-center mb-6">
+            <i class="fa-solid fa-screwdriver-wrench text-white text-2xl"></i>
+          </div>
+          <h3 class="text-2xl font-bold text-[var(--navy)] mb-3">Renovations & Remodeling</h3>
+          <p class="text-gray-600 mb-4">
+            Transform existing spaces with expert renovations that add value and modern functionality.
+          </p>
+          <ul class="space-y-2 text-gray-600">
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[var(--gold)]"></i> Complete Makeovers</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[var(--gold)]"></i> Extensions</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[var(--gold)]"></i> Modernizations</li>
+          </ul>
+        </div>
+        
+        <div class="bg-white p-8 rounded-2xl shadow-lg card-hover border border-gray-100">
+          <div class="service-icon w-16 h-16 rounded-xl flex items-center justify-center mb-6">
+            <i class="fa-solid fa-compass-drafting text-white text-2xl"></i>
+          </div>
+          <h3 class="text-2xl font-bold text-[var(--navy)] mb-3">Project Management</h3>
+          <p class="text-gray-600 mb-4">
+            End-to-end project oversight ensuring timelines, budgets, and quality standards are met.
+          </p>
+          <ul class="space-y-2 text-gray-600">
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[var(--gold)]"></i> Planning & Design</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[var(--gold)]"></i> Budget Control</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[var(--gold)]"></i> Quality Assurance</li>
+          </ul>
+        </div>
+        
+        <div class="bg-white p-8 rounded-2xl shadow-lg card-hover border border-gray-100">
+          <div class="service-icon w-16 h-16 rounded-xl flex items-center justify-center mb-6">
+            <i class="fa-solid fa-hard-hat text-white text-2xl"></i>
+          </div>
+          <h3 class="text-2xl font-bold text-[var(--navy)] mb-3">Site Development</h3>
+          <p class="text-gray-600 mb-4">
+            Complete site preparation and development services from clearing to final grading.
+          </p>
+          <ul class="space-y-2 text-gray-600">
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[var(--gold)]"></i> Land Clearing</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[var(--gold)]"></i> Excavation</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[var(--gold)]"></i> Foundation Work</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Gallery -->
+  <section id="projects" class="py-20 lg:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <div class="inline-block text-[var(--gold)] font-semibold mb-3">PORTFOLIO</div>
+        <h2 class="text-4xl lg:text-5xl font-extrabold text-[var(--navy)] mb-4" style="font-family: 'Manrope', sans-serif;">
+          Featured Projects
+        </h2>
+        <p class="text-gray-600 text-lg">
+          Explore our recent work showcasing quality craftsmanship and attention to detail across Bethlehem.
+        </p>
+      </div>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="gallery-item relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+          <img src="https://images.unsplash.com/photo-1541976590-713941681591?q=80&w=2070&auto=format&fit=crop" alt="Commercial Building Project" class="gallery-img w-full h-80 object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-[var(--navy)] via-[var(--navy)]/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+            <div class="text-white">
+              <h3 class="text-xl font-bold mb-1">Commercial Complex</h3>
+              <p class="text-sm text-gray-300">Bethlehem, Free State</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="gallery-item relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=2053&auto=format&fit=crop" alt="Residential Construction" class="gallery-img w-full h-80 object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-[var(--navy)] via-[var(--navy)]/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+            <div class="text-white">
+              <h3 class="text-xl font-bold mb-1">Luxury Residence</h3>
+              <p class="text-sm text-gray-300">Residential Development</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="gallery-item relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=2031&auto=format&fit=crop" alt="Civil Engineering Project" class="gallery-img w-full h-80 object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-[var(--navy)] via-[var(--navy)]/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+            <div class="text-white">
+              <h3 class="text-xl font-bold mb-1">Road Infrastructure</h3>
+              <p class="text-sm text-gray-300">Civil Works Project</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="gallery-item relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+          <img src="https://images.unsplash.com/photo-1531834685032-c34bf6f77ec9?q=80&w=2070&auto=format&fit=crop" alt="Renovation Project" class="gallery-img w-full h-80 object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-[var(--navy)] via-[var(--navy)]/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+            <div class="text-white">
+              <h3 class="text-xl font-bold mb-1">Office Renovation</h3>
+              <p class="text-sm text-gray-300">Complete Remodeling</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="gallery-item relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+          <img src="https://images.unsplash.com/photo-1590080875515-8a3a8fdc573e?q=80&w=2069&auto=format&fit=crop" alt="Construction Site" class="gallery-img w-full h-80 object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-[var(--navy)] via-[var(--navy)]/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+            <div class="text-white">
+              <h3 class="text-xl font-bold mb-1">Site Development</h3>
+              <p class="text-sm text-gray-300">Foundation & Earthworks</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="gallery-item relative overflow-hidden rounded-2xl shadow-lg group cursor-pointer">
+          <img src="https://images.unsplash.com/photo-1504307651254-35680f988417?q=80&w=2070&auto=format&fit=crop" alt="Modern Construction" class="gallery-img w-full h-80 object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-[var(--navy)] via-[var(--navy)]/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+            <div class="text-white">
+              <h3 class="text-xl font-bold mb-1">Industrial Facility</h3>
+              <p class="text-sm text-gray-300">Warehouse Construction</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center mt-12">
+        <a href="#contact" class="inline-block bg-[var(--navy)] text-white px-8 py-4 rounded-lg font-bold hover:bg-[var(--navy-light)] transition">
+          Discuss Your Project <i class="fa-solid fa-arrow-right ml-2"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About/Why Choose Us -->
+  <section id="about" class="py-20 lg:py-28 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <div class="inline-block text-[var(--gold)] font-semibold mb-3">WHY OVG CIVILS</div>
+          <h2 class="text-4xl lg:text-5xl font-extrabold text-[var(--navy)] mb-6" style="font-family: 'Manrope', sans-serif;">
+            Building Trust Through Quality & Integrity
+          </h2>
+          <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+            OVG CIVILS (Pty) Ltd is a trusted construction contractor serving Bethlehem and the Free State region. We combine years of industry expertise with modern construction techniques to deliver projects that exceed expectations.
+          </p>
+          
+          <div class="space-y-6">
+            <div class="flex gap-4">
+              <div class="flex-shrink-0 w-12 h-12 gold-gradient rounded-lg flex items-center justify-center">
+                <i class="fa-solid fa-medal text-white text-xl"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-[var(--navy)] text-lg mb-1">Proven Excellence</h3>
+                <p class="text-gray-600">4.4 star rating from satisfied clients across multiple successful projects in the region.</p>
+              </div>
+            </div>
+            
+            <div class="flex gap-4">
+              <div class="flex-shrink-0 w-12 h-12 gold-gradient rounded-lg flex items-center justify-center">
+                <i class="fa-solid fa-users-gear text-white text-xl"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-[var(--navy)] text-lg mb-1">Expert Team</h3>
+                <p class="text-gray-600">Skilled professionals with extensive experience in civil, commercial, and residential construction.</p>
+              </div>
+            </div>
+            
+            <div class="flex gap-4">
+              <div class="flex-shrink-0 w-12 h-12 gold-gradient rounded-lg flex items-center justify-center">
+                <i class="fa-solid fa-clock text-white text-xl"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-[var(--navy)] text-lg mb-1">On-Time Delivery</h3>
+                <p class="text-gray-600">We respect your timeline and budget, delivering quality results when we promise.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1504307651254-35680f988417?q=80&w=2070&auto=format&fit=crop" alt="Construction Team" class="rounded-2xl shadow-2xl">
+          <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-xl border border-gray-100 max-w-xs">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="flex star-rating">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+              </div>
+              <span class="font-bold text-[var(--navy)]">4.4/5.0</span>
+            </div>
+            <p class="text-gray-600 text-sm">Based on 7 Google Reviews from verified clients</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-20 bg-[var(--navy)] relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <div class="absolute inset-0" style="background-image: url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=2070'); background-size: cover; background-position: center;"></div>
+    </div>
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+      <h2 class="text-4xl lg:text-5xl font-extrabold text-white mb-6" style="font-family: 'Manrope', sans-serif;">
+        Ready to Start Your Construction Project?
+      </h2>
+      <p class="text-xl text-gray-300 mb-10">
+        Let's discuss how OVG CIVILS can bring your vision to life with quality construction and exceptional service.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="tel:0729547470" class="btn-gold text-white px-8 py-4 rounded-lg font-bold text-lg shadow-xl">
+          <i class="fa-solid fa-phone mr-2"></i>Call 072 954 7470
+        </a>
+        <a href="#contact" class="bg-white text-[var(--navy)] px-8 py-4 rounded-lg font-bold text-lg hover:bg-gray-100 transition">
+          <i class="fa-solid fa-envelope mr-2"></i>Request Quote
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 lg:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <div class="inline-block text-[var(--gold)] font-semibold mb-3">GET IN TOUCH</div>
+        <h2 class="text-4xl lg:text-5xl font-extrabold text-[var(--navy)] mb-4" style="font-family: 'Manrope', sans-serif;">
+          Let's Build Something Great Together
+        </h2>
+        <p class="text-gray-600 text-lg">
+          Contact us today for a free consultation and quote. We're ready to discuss your construction needs.
+        </p>
+      </div>
+      
+      <div class="grid lg:grid-cols-5 gap-8">
+        <div class="lg:col-span-3">
+          <form id="contact-form" class="bg-gray-50 p-8 rounded-2xl border border-gray-200">
+            <div class="grid sm:grid-cols-2 gap-6 mb-6">
+              <div>
+                <label class="block text-gray-700 font-semibold mb-2">Full Name *</label>
+                <input type="text" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[var(--gold)] focus:border-transparent">
+              </div>
+              <div>
+                <label class="block text-gray-700 font-semibold mb-2">Phone Number *</label>
+                <input type="tel" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[var(--gold)] focus:border-transparent">
+              </div>
+            </div>
+            
+            <div class="mb-6">
+              <label class="block text-gray-700 font-semibold mb-2">Email Address *</label>
+              <input type="email" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[var(--gold)] focus:border-transparent">
+            </div>
+            
+            <div class="mb-6">
+              <label class="block text-gray-700 font-semibold mb-2">Project Type *</label>
+              <select required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[var(--gold)] focus:border-transparent">
+                <option value="">Select a service</option>
+                <option>Commercial Construction</option>
+                <option>Residential Construction</option>
+                <option>Civil Engineering</option>
+                <option>Renovations & Remodeling</option>
+                <option>Project Management</option>
+                <option>Site Development</option>
+                <option>Other</option>
+              </select>
+            </div>
+            
+            <div class="mb-6">
+              <label class="block text-gray-700 font-semibold mb-2">Project Details *</label>
+              <textarea required rows="5" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[var(--gold)] focus:border-transparent" placeholder="Tell us about your project..."></textarea>
+            </div>
+            
+            <button type="submit" class="w-full btn-gold text-white py-4 rounded-lg font-bold text-lg">
+              Send Message <i class="fa-solid fa-paper-plane ml-2"></i>
+            </button>
+          </form>
+        </div>
+        
+        <div class="lg:col-span-2 space-y-6">
+          <div class="bg-[var(--navy)] text-white p-8 rounded-2xl">
+            <h3 class="text-2xl font-bold mb-6">Contact Information</h3>
+            
+            <div class="space-y-6">
+              <div class="flex gap-4">
+                <div class="flex-shrink-0 w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center">
+                  <i class="fa-solid fa-phone text-[var(--gold)]"></i>
+                </div>
+                <div>
+                  <div class="text-gray-400 text-sm mb-1">Phone</div>
+                  <a href="tel:0729547470" class="text-lg font-semibold hover:text-[var(--gold)] transition">072 954 7470</a>
+                </div>
+              </div>
+              
+              <div class="flex gap-4">
+                <div class="flex-shrink-0 w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center">
+                  <i class="fa-solid fa-location-dot text-[var(--gold)]"></i>
+                </div>
+                <div>
+                  <div class="text-gray-400 text-sm mb-1">Address</div>
+                  <div class="text-lg font-semibold">Plot Mary Ann no 8<br>Bethlehem, 9701</div>
+                </div>
+              </div>
+              
+              <div class="flex gap-4">
+                <div class="flex-shrink-0 w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center">
+                  <i class="fa-solid fa-clock text-[var(--gold)]"></i>
+                </div>
+                <div>
+                  <div class="text-gray-400 text-sm mb-1">Business Hours</div>
+                  <div class="text-lg font-semibold">
+                    <span class="inline-block px-3 py-1 bg-green-500/20 text-green-400 rounded-full text-sm mb-2">Open Now</span><br>
+                    Closes 5:00 PM
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="bg-gray-50 p-8 rounded-2xl border border-gray-200">
+            <h3 class="text-xl font-bold text-[var(--navy)] mb-4">Quick Response</h3>
+            <p class="text-gray-600 mb-4">We typically respond to inquiries within 2 hours during business hours.</p>
+            <div class="flex items-center gap-2 text-[var(--gold)]">
+              <i class="fa-solid fa-shield-halved"></i>
+              <span class="font-semibold">Licensed & Insured Contractor</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Map -->
+      <div class="mt-12 rounded-2xl overflow-hidden shadow-xl border border-gray-200">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d27980.234!2d28.295!3d-28.230!2m3!1f0!2f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e8d8c8b8b8b%3A0x8b8b8b8b!2sBethlehem%2C%20Free%20State!5e0!3m2!1sen!2sza!4v1234567890"
+          width="100%" 
+          height="400" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade"
+          title="OVG CIVILS Location Map">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[var(--navy-dark)] text-gray-400 py-12 border-t border-gray-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-8 mb-8">
+        <div class="md:col-span-2">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-11 h-11 gold-gradient rounded-lg flex items-center justify-center">
+              <i class="fa-solid fa-helmet-safety text-white text-xl"></i>
+            </div>
+            <div>
+              <div class="text-white font-bold text-xl">OVG CIVILS</div>
+              <div class="text-gray-500 text-xs">(Pty) Ltd</div>
+            </div>
+          <p class="text-gray-400 mb-6 max-w-md">
+            Professional construction contractor delivering excellence in Bethlehem and the Free State. Building your vision with quality, integrity, and expertise.
+          </p>
+          <div class="flex items-center gap-2 mb-2">
+            <div class="flex star-rating text-sm">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+            </div>
+            <span class="text-white font-semibold">4.4/5.0</span>
+            <span class="text-sm">• 7 Google Reviews</span>
+          </div>
+        </div>
+        
+        <div>
+          <h4 class="text-white font-bold mb-4">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="#home" class="hover:text-[var(--gold)] transition">Home</a></li>
+            <li><a href="#services" class="hover:text-[var(--gold)] transition">Services</a></li>
+            <li><a href="#projects" class="hover:text-[var(--gold)] transition">Projects</a></li>
+            <li><a href="#about" class="hover:text-[var(--gold)] transition">About Us</a></li>
+            <li><a href="#contact" class="hover:text-[var(--gold)] transition">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="text-white font-bold mb-4">Contact Us</h4>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-phone text-[var(--gold)] mt-1"></i>
+              <a href="tel:0729547470" class="hover:text-white transition">072 954 7470</a>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-location-dot text-[var(--gold)] mt-1"></i>
+              <span>Plot Mary Ann no 8<br>Bethlehem, 9701</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-clock text-[var(--gold)] mt-1"></i>
+              <span>Open • Closes 5 PM</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="pt-8 border-t border-gray-800 text-center text-sm">
+        <p>&copy; 2024 OVG CIVILS (Pty) Ltd. All Rights Reserved. | Professional Construction Contractor in Bethlehem</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile CTA -->
+  <div class="md:hidden fixed bottom-0 left-0 right-0 bg-[var(--navy)] border-t border-gray-700 p-4 z-40">
+    <div class="grid grid-cols-2 gap-3">
+      <a href="tel:0729547470" class="btn-gold text-white py-3 rounded-lg font-bold text-center">
+        <i class="fa-solid fa-phone mr-1"></i>Call Now
+      </a>
+      <a href="#contact" class="bg-white text-[var(--navy)] py-3 rounded-lg font-bold text-center">
+        <i class="fa-solid fa-envelope mr-1"></i>Get Quote
+      </a>
+    </div>
+  </div>
+
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const navbar = document.getElementById('navbar');
+    
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      const icon = mobileMenuBtn.querySelector('i');
+      icon.classList.toggle('fa-bars');
+      icon.classList.toggle('fa-xmark');
+    });
+    
+    // Close mobile menu on link click
+    document.querySelectorAll('#mobile-menu a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.querySelector('i').classList.add('fa-bars');
+        mobileMenuBtn.querySelector('i').classList.remove('fa-xmark');
+      });
+    });
+    
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('bg-[var(--navy)]', 'nav-blur', 'shadow-lg');
+        navbar.classList.remove('bg-transparent');
+      } else {
+        navbar.classList.remove('bg-[var(--navy)]', 'nav-blur', 'shadow-lg');
+        navbar.classList.add('bg-transparent');
+      }
+    });
+    
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          const offset = 80;
+          const targetPosition = target.offsetTop - offset;
+          window.scrollTo({
+            top: targetPosition,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+    
+    // Form submission handlers
+    document.getElementById('hero-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Thank you for your inquiry! We will contact you within 2 hours to discuss your project.');
+      e.target.reset();
+    });
+    
+    document.getElementById('contact-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Thank you for contacting OVG CIVILS! Your message has been received. We will respond within 2 hours during business hours.');
+      e.target.reset();
+    });
+    
+    // Update hours based on current time
+    function updateBusinessHours() {
+      const now = new Date();
+      const hour = now.getHours();
+      const isOpen = hour >= 8 && hour < 17 && now.getDay() !== 0; // 8am-5pm, not Sunday
+      const statusElements = document.querySelectorAll('[data-business-status]');
+      statusElements.forEach(el => {
+        if (isOpen) {
+          el.textContent = 'Open Now';
+          el.className = 'inline-block px-3 py-1 bg-green-500/20 text-green-400 rounded-full text-sm mb-2';
+        } else {
+          el.textContent = 'Closed';
+          el.className = 'inline-block px-3 py-1 bg-red-500/20 text-red-400 rounded-full text-sm mb-2';
+        }
+      });
+    }
+    updateBusinessHours();
+  </script>
+<script>(function(){document.addEventListener("click",function(e){var a=e.target.closest("[data-product-id]");if(!a)return;e.preventDefault();var pid=a.getAttribute("data-product-id");if(pid)parent.postMessage({type:"ecto-artifact-link-click",productId:pid},"*")})})();</script>
+</body>
+</html>
